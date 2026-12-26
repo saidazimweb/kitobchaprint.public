@@ -18,7 +18,9 @@
     .btn-sm { padding: 5px 10px; font-size: 11px; }
     .btn-full { width: 100%; }
 
-    .upload-box { display: flex; align-items: center; justify-content: center; height: 75vh; }
+    .upload-box { display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; height: 75vh; }
+    .author { font-size: 14px; color: #475569; }
+    .author a { color: #1d4ed8; font-weight: 600; display: inline-block; padding: 8px 0; }
     .drop-zone { background: #fff; border: 2px dashed #93c5fd; border-radius: 12px; padding: 60px 40px; text-align: center; max-width: 500px; width: 100%; cursor: pointer; }
     .drop-zone:hover { border-color: #2563eb; background: #eff6ff; }
     .drop-icon { font-size: 50px; margin-bottom: 12px; }
@@ -189,6 +191,7 @@
       <input type="file" id="fileInp" accept="application/pdf" style="display:none">
       <button class="btn btn-primary">Fayl tanlash</button>
     </div>
+    <p class="author">Muallif: <a href="https://t.me/SaidazimUstoz" target="_blank" rel="noopener">Saidazim Ustoz</a></p>
   </div>
 
   <div id="workspaceView" class="workspace" style="display:none;">
